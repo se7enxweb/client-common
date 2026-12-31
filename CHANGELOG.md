@@ -1,5 +1,10 @@
 # Change Log
 
+## 2.7.5.1 of se7enxweb/client-common
+
+- `symfony/options-resolver` 3.4.20 and later 3.4 versions are allowed again. The code is the one of 2.7.5.
+- The package is `se7enxweb/client-common` and replaces `php-http/client-common` 2.7.5.
+
 ## 2.7.5 - 2026-12-28
 
 - [RedirectPlugin Security] (GHSA-rgp7-38fv-5m7h): When following a redirect to a different origin, `RedirectPlugin` no

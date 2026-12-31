@@ -1,15 +1,24 @@
 {
-    "name": "php-http/client-common",
-    "description": "Common HTTP Client implementations and tools for HTTPlug",
+    "name": "se7enxweb/client-common",
+    "description": "Common HTTP Client implementations and tools for HTTPlug (se7enxweb copy of php-http/client-common 2.7 with its security corrections, for projects on Symfony 3.4)",
     "license": "MIT",
     "keywords": ["http", "client", "httplug", "common"],
-    "homepage": "http://httplug.io",
+    "homepage": "https://github.com/se7enxweb/client-common",
     "authors": [
         {
             "name": "Márk Sági-Kazár",
             "email": "mark.sagikazar@gmail.com"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "role": "Maintainer of this copy"
         }
     ],
+    "support": {
+        "source": "https://github.com/se7enxweb/client-common",
+        "docs": "https://docs.php-http.org/en/latest/components/client-common.html"
+    },
     "require": {
         "php": "^7.1 || ^8.0",
         "php-http/httplug": "^2.0",
@@ -17,8 +26,11 @@
         "psr/http-client": "^1.0",
         "psr/http-factory": "^1.0",
         "psr/http-message": "^1.0 || ^2.0",
-        "symfony/options-resolver": "~4.0.15 || ~4.1.9 || ^4.2.1 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
+        "symfony/options-resolver": "^3.4.20 || ~4.0.15 || ~4.1.9 || ^4.2.1 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
         "symfony/polyfill-php80": "^1.17"
+    },
+    "replace": {
+        "php-http/client-common": "2.7.5"
     },
     "require-dev": {
         "doctrine/instantiator": "^1.1",
@@ -53,5 +65,10 @@
     },
     "config": {
         "sort-packages": true
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-2.7.x": "2.7.x-dev"
+        }
     }
 }
